@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Service1" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:51326/Service1.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:51326/Service1.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:51326/Service1.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/ArtHaus" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService1_GetArtworks_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtworks" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtworks_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtworksResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddArt_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddArt" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddArt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddArtResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_Register_InputMessage">
+    <wsdl:part name="parameters" element="tns:Register" />
+  </wsdl:message>
+  <wsdl:message name="IService1_Register_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtById" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_BecomeArtist_InputMessage">
+    <wsdl:part name="parameters" element="tns:BecomeArtist" />
+  </wsdl:message>
+  <wsdl:message name="IService1_BecomeArtist_OutputMessage">
+    <wsdl:part name="parameters" element="tns:BecomeArtistResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_Login_InputMessage">
+    <wsdl:part name="parameters" element="tns:Login" />
+  </wsdl:message>
+  <wsdl:message name="IService1_Login_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_addCartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:addCartItem" />
+  </wsdl:message>
+  <wsdl:message name="IService1_addCartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:addCartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_QuantityUpdate_InputMessage">
+    <wsdl:part name="parameters" element="tns:QuantityUpdate" />
+  </wsdl:message>
+  <wsdl:message name="IService1_QuantityUpdate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:QuantityUpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_CreateCart_InputMessage">
+    <wsdl:part name="parameters" element="tns:CreateCart" />
+  </wsdl:message>
+  <wsdl:message name="IService1_CreateCart_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CreateCartResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_getCart_InputMessage">
+    <wsdl:part name="parameters" element="tns:getCart" />
+  </wsdl:message>
+  <wsdl:message name="IService1_getCart_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getCartResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_getCartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:getCartItem" />
+  </wsdl:message>
+  <wsdl:message name="IService1_getCartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getCartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_getItems_InputMessage">
+    <wsdl:part name="parameters" element="tns:getItems" />
+  </wsdl:message>
+  <wsdl:message name="IService1_getItems_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getItemsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetListingsByArtwork_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetListingsByArtwork" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetListingsByArtwork_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetListingsByArtworkResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetListingById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetListingById" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetListingById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetListingByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAuctionListings_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAuctionListings" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetAuctionListings_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAuctionListingsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetFixedPriceListings_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetFixedPriceListings" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetFixedPriceListings_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetFixedPriceListingsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetUserById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUserById" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetUserById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUserByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtistByUserId_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtistByUserId" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtistByUserId_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtistByUserIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtists_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtists" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtists_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtistsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteArt_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteArt" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteArt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteArtResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateArt_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateArt" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateArt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateArtResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateArtist_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateArtist" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateArtist_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateArtistResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_EditProfile_InputMessage">
+    <wsdl:part name="parameters" element="tns:EditProfile" />
+  </wsdl:message>
+  <wsdl:message name="IService1_EditProfile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EditProfileResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_PlaceBid_InputMessage">
+    <wsdl:part name="parameters" element="tns:PlaceBid" />
+  </wsdl:message>
+  <wsdl:message name="IService1_PlaceBid_OutputMessage">
+    <wsdl:part name="parameters" element="tns:PlaceBidResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetBidsForListing_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBidsForListing" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetBidsForListing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBidsForListingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddArtwork_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddArtwork" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddArtwork_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddArtworkResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddListing_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddListing" />
+  </wsdl:message>
+  <wsdl:message name="IService1_AddListing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddListingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_RejectListing_InputMessage">
+    <wsdl:part name="parameters" element="tns:RejectListing" />
+  </wsdl:message>
+  <wsdl:message name="IService1_RejectListing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RejectListingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ApproveListing_InputMessage">
+    <wsdl:part name="parameters" element="tns:ApproveListing" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ApproveListing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ApproveListingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetPendingListings_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPendingListings" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetPendingListings_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPendingListingsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetInvoiceForOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoiceForOrder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetInvoiceForOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoiceForOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderForInvoice_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderForInvoice" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderForInvoice_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderForInvoiceResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderItemsForInvoice_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderItemsForInvoice" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetOrderItemsForInvoice_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderItemsForInvoiceResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateInvoiceStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateInvoiceStatus" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateInvoiceStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateInvoiceStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetInvoicesForUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoicesForUser" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetInvoicesForUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoicesForUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetInvoiceById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoiceById" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetInvoiceById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoiceByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_CreateOrderFromCart_InputMessage">
+    <wsdl:part name="parameters" element="tns:CreateOrderFromCart" />
+  </wsdl:message>
+  <wsdl:message name="IService1_CreateOrderFromCart_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CreateOrderFromCartResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ApplyToBecomeArtist_InputMessage">
+    <wsdl:part name="parameters" element="tns:ApplyToBecomeArtist" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ApplyToBecomeArtist_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ApplyToBecomeArtistResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_VerifyArtist_InputMessage">
+    <wsdl:part name="parameters" element="tns:VerifyArtist" />
+  </wsdl:message>
+  <wsdl:message name="IService1_VerifyArtist_OutputMessage">
+    <wsdl:part name="parameters" element="tns:VerifyArtistResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetUnverifiedArtistById_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUnverifiedArtistById" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetUnverifiedArtistById_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUnverifiedArtistByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetUnverifiedArtists_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUnverifiedArtists" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetUnverifiedArtists_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUnverifiedArtistsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtworksByArtist_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtworksByArtist" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetArtworksByArtist_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetArtworksByArtistResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetListingsByArtist_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetListingsByArtist" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetListingsByArtist_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetListingsByArtistResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_RemoveCartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:RemoveCartItem" />
+  </wsdl:message>
+  <wsdl:message name="IService1_RemoveCartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RemoveCartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ClearCart_InputMessage">
+    <wsdl:part name="parameters" element="tns:ClearCart" />
+  </wsdl:message>
+  <wsdl:message name="IService1_ClearCart_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ClearCartResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteListing_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteListing" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteListing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteListingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateListing_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateListing" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateListing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateListingResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService1">
+    <wsdl:operation name="GetArtworks">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetArtworks" message="tns:IService1_GetArtworks_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetArtworksResponse" message="tns:IService1_GetArtworks_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddArt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddArt" message="tns:IService1_AddArt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddArtResponse" message="tns:IService1_AddArt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Register">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/Register" message="tns:IService1_Register_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/RegisterResponse" message="tns:IService1_Register_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetArtById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetArtById" message="tns:IService1_GetArtById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetArtByIdResponse" message="tns:IService1_GetArtById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="BecomeArtist">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/BecomeArtist" message="tns:IService1_BecomeArtist_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/BecomeArtistResponse" message="tns:IService1_BecomeArtist_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/Login" message="tns:IService1_Login_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/LoginResponse" message="tns:IService1_Login_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="addCartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/addCartItem" message="tns:IService1_addCartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/addCartItemResponse" message="tns:IService1_addCartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="QuantityUpdate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/QuantityUpdate" message="tns:IService1_QuantityUpdate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/QuantityUpdateResponse" message="tns:IService1_QuantityUpdate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateCart">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/CreateCart" message="tns:IService1_CreateCart_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/CreateCartResponse" message="tns:IService1_CreateCart_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getCart">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/getCart" message="tns:IService1_getCart_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/getCartResponse" message="tns:IService1_getCart_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getCartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/getCartItem" message="tns:IService1_getCartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/getCartItemResponse" message="tns:IService1_getCartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getItems">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/getItems" message="tns:IService1_getItems_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/getItemsResponse" message="tns:IService1_getItems_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetListingsByArtwork">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetListingsByArtwork" message="tns:IService1_GetListingsByArtwork_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetListingsByArtworkResponse" message="tns:IService1_GetListingsByArtwork_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetListingById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetListingById" message="tns:IService1_GetListingById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetListingByIdResponse" message="tns:IService1_GetListingById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAuctionListings">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetAuctionListings" message="tns:IService1_GetAuctionListings_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetAuctionListingsResponse" message="tns:IService1_GetAuctionListings_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFixedPriceListings">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetFixedPriceListings" message="tns:IService1_GetFixedPriceListings_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetFixedPriceListingsResponse" message="tns:IService1_GetFixedPriceListings_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUserById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetUserById" message="tns:IService1_GetUserById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetUserByIdResponse" message="tns:IService1_GetUserById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetArtistByUserId">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetArtistByUserId" message="tns:IService1_GetArtistByUserId_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetArtistByUserIdResponse" message="tns:IService1_GetArtistByUserId_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetArtists">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetArtists" message="tns:IService1_GetArtists_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetArtistsResponse" message="tns:IService1_GetArtists_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteArt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteArt" message="tns:IService1_DeleteArt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteArtResponse" message="tns:IService1_DeleteArt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateArt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateArt" message="tns:IService1_UpdateArt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateArtResponse" message="tns:IService1_UpdateArt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateArtist">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateArtist" message="tns:IService1_UpdateArtist_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateArtistResponse" message="tns:IService1_UpdateArtist_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EditProfile">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/EditProfile" message="tns:IService1_EditProfile_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/EditProfileResponse" message="tns:IService1_EditProfile_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="PlaceBid">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/PlaceBid" message="tns:IService1_PlaceBid_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/PlaceBidResponse" message="tns:IService1_PlaceBid_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBidsForListing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetBidsForListing" message="tns:IService1_GetBidsForListing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetBidsForListingResponse" message="tns:IService1_GetBidsForListing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddArtwork">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddArtwork" message="tns:IService1_AddArtwork_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddArtworkResponse" message="tns:IService1_AddArtwork_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddListing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/AddListing" message="tns:IService1_AddListing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/AddListingResponse" message="tns:IService1_AddListing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RejectListing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/RejectListing" message="tns:IService1_RejectListing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/RejectListingResponse" message="tns:IService1_RejectListing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ApproveListing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/ApproveListing" message="tns:IService1_ApproveListing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/ApproveListingResponse" message="tns:IService1_ApproveListing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPendingListings">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetPendingListings" message="tns:IService1_GetPendingListings_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetPendingListingsResponse" message="tns:IService1_GetPendingListings_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoiceForOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetInvoiceForOrder" message="tns:IService1_GetInvoiceForOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetInvoiceForOrderResponse" message="tns:IService1_GetInvoiceForOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderForInvoice">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetOrderForInvoice" message="tns:IService1_GetOrderForInvoice_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetOrderForInvoiceResponse" message="tns:IService1_GetOrderForInvoice_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderItemsForInvoice">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetOrderItemsForInvoice" message="tns:IService1_GetOrderItemsForInvoice_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetOrderItemsForInvoiceResponse" message="tns:IService1_GetOrderItemsForInvoice_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateInvoiceStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateInvoiceStatus" message="tns:IService1_UpdateInvoiceStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateInvoiceStatusResponse" message="tns:IService1_UpdateInvoiceStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoicesForUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetInvoicesForUser" message="tns:IService1_GetInvoicesForUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetInvoicesForUserResponse" message="tns:IService1_GetInvoicesForUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoiceById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetInvoiceById" message="tns:IService1_GetInvoiceById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetInvoiceByIdResponse" message="tns:IService1_GetInvoiceById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateOrderFromCart">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/CreateOrderFromCart" message="tns:IService1_CreateOrderFromCart_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/CreateOrderFromCartResponse" message="tns:IService1_CreateOrderFromCart_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ApplyToBecomeArtist">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/ApplyToBecomeArtist" message="tns:IService1_ApplyToBecomeArtist_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/ApplyToBecomeArtistResponse" message="tns:IService1_ApplyToBecomeArtist_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VerifyArtist">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/VerifyArtist" message="tns:IService1_VerifyArtist_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/VerifyArtistResponse" message="tns:IService1_VerifyArtist_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUnverifiedArtistById">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetUnverifiedArtistById" message="tns:IService1_GetUnverifiedArtistById_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetUnverifiedArtistByIdResponse" message="tns:IService1_GetUnverifiedArtistById_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUnverifiedArtists">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetUnverifiedArtists" message="tns:IService1_GetUnverifiedArtists_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetUnverifiedArtistsResponse" message="tns:IService1_GetUnverifiedArtists_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetArtworksByArtist">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetArtworksByArtist" message="tns:IService1_GetArtworksByArtist_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetArtworksByArtistResponse" message="tns:IService1_GetArtworksByArtist_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetListingsByArtist">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetListingsByArtist" message="tns:IService1_GetListingsByArtist_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetListingsByArtistResponse" message="tns:IService1_GetListingsByArtist_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RemoveCartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/RemoveCartItem" message="tns:IService1_RemoveCartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/RemoveCartItemResponse" message="tns:IService1_RemoveCartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ClearCart">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/ClearCart" message="tns:IService1_ClearCart_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/ClearCartResponse" message="tns:IService1_ClearCart_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteListing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteListing" message="tns:IService1_DeleteListing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteListingResponse" message="tns:IService1_DeleteListing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateListing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateListing" message="tns:IService1_UpdateListing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateListingResponse" message="tns:IService1_UpdateListing_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService1" type="tns:IService1">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetArtworks">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetArtworks" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddArt">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddArt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Register">
+      <soap:operation soapAction="http://tempuri.org/IService1/Register" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetArtById">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetArtById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BecomeArtist">
+      <soap:operation soapAction="http://tempuri.org/IService1/BecomeArtist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <soap:operation soapAction="http://tempuri.org/IService1/Login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="addCartItem">
+      <soap:operation soapAction="http://tempuri.org/IService1/addCartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QuantityUpdate">
+      <soap:operation soapAction="http://tempuri.org/IService1/QuantityUpdate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateCart">
+      <soap:operation soapAction="http://tempuri.org/IService1/CreateCart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getCart">
+      <soap:operation soapAction="http://tempuri.org/IService1/getCart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getCartItem">
+      <soap:operation soapAction="http://tempuri.org/IService1/getCartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getItems">
+      <soap:operation soapAction="http://tempuri.org/IService1/getItems" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetListingsByArtwork">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetListingsByArtwork" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetListingById">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetListingById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAuctionListings">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetAuctionListings" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFixedPriceListings">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetFixedPriceListings" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUserById">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetUserById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetArtistByUserId">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetArtistByUserId" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetArtists">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetArtists" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteArt">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteArt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateArt">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateArt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateArtist">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateArtist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EditProfile">
+      <soap:operation soapAction="http://tempuri.org/IService1/EditProfile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PlaceBid">
+      <soap:operation soapAction="http://tempuri.org/IService1/PlaceBid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBidsForListing">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetBidsForListing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddArtwork">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddArtwork" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddListing">
+      <soap:operation soapAction="http://tempuri.org/IService1/AddListing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RejectListing">
+      <soap:operation soapAction="http://tempuri.org/IService1/RejectListing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ApproveListing">
+      <soap:operation soapAction="http://tempuri.org/IService1/ApproveListing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPendingListings">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetPendingListings" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoiceForOrder">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetInvoiceForOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderForInvoice">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetOrderForInvoice" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrderItemsForInvoice">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetOrderItemsForInvoice" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateInvoiceStatus">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateInvoiceStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoicesForUser">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetInvoicesForUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoiceById">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetInvoiceById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateOrderFromCart">
+      <soap:operation soapAction="http://tempuri.org/IService1/CreateOrderFromCart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ApplyToBecomeArtist">
+      <soap:operation soapAction="http://tempuri.org/IService1/ApplyToBecomeArtist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VerifyArtist">
+      <soap:operation soapAction="http://tempuri.org/IService1/VerifyArtist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUnverifiedArtistById">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetUnverifiedArtistById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUnverifiedArtists">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetUnverifiedArtists" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetArtworksByArtist">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetArtworksByArtist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetListingsByArtist">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetListingsByArtist" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RemoveCartItem">
+      <soap:operation soapAction="http://tempuri.org/IService1/RemoveCartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ClearCart">
+      <soap:operation soapAction="http://tempuri.org/IService1/ClearCart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteListing">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteListing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateListing">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateListing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service1">
+    <wsdl:port name="BasicHttpBinding_IService1" binding="tns:BasicHttpBinding_IService1">
+      <soap:address location="http://localhost:51326/Service1.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

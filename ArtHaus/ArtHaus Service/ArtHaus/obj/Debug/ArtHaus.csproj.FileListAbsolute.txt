@@ -1,0 +1,49 @@
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\User\Desktop\IFMA\IFMA 2B\IFM PROJECT\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\Wandile\Desktop\Ifm2B Pracs 2025\ArtHaus_Copy\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\User\Desktop\gr ntk\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\Wandile\Downloads\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll.config
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.dll
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\bin\ArtHaus.pdb
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.dll
+C:\Users\User\Downloads\38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App\ArtHaus\ArtHaus\ArtHaus Service\ArtHaus\obj\Debug\ArtHaus.pdb
